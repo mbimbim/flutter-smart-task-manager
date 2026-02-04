@@ -24,12 +24,19 @@ Proyek ini saya gunakan sebagai **portfolio pribadi** untuk menunjukkan kemampua
 
 ## 📸 Screenshots
 
-Tambahkan screenshot UI terbaik kamu ke folder `assets/screenshots` lalu referensikan di sini, misalnya:
+Simpan screenshot UI ke folder `assets/screenshots` dengan nama file berikut (bisa kamu ganti nanti):
 
-```markdown
+- `assets/screenshots/login.png`
+- `assets/screenshots/home.png`
+
+Setelah file tersebut ada, README ini akan menampilkan gambar secara otomatis:
+
+![Register Screen](assets/screenshots/register.png)
 ![Login Screen](assets/screenshots/login.png)
 ![Home Screen](assets/screenshots/home.png)
-```
+![Add Task Screen](assets/screenshots/addtask.png)
+![Dark Mode Screen](assets/screenshots/darkmode.png)
+
 
 ## 🏗️ Arsitektur
 
